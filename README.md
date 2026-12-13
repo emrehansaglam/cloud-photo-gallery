@@ -4,7 +4,11 @@ A small photo gallery: users sign in with **Microsoft Entra ID**, upload photos,
 The app is intentionally small. The focus is the **multi-cloud architecture** on **Google Cloud + AWS**, built entirely with **Terraform** and deployed by **GitHub Actions** using **OIDC** (no stored cloud keys).
 
 - **Live app:** https://cloud-photo-gallery-e97cb-gallery.web.app
+<<<<<<< Updated upstream
 - **Demo video:** `<YouTube unlisted / Google Drive link>` *(fill in)*
+=======
+- **Demo video (9 min):** [watch / download demo-video.mp4](https://github.com/emrehansaglam/cloud-photo-gallery/releases/download/v1.0/demo-video.mp4), attached to the [v1.0 release](https://github.com/emrehansaglam/cloud-photo-gallery/releases/tag/v1.0)
+>>>>>>> Stashed changes
 - **Author:** Emrehan Sağlam
 
 ---
@@ -153,7 +157,9 @@ Everything uses free tiers or scale-to-zero pricing. AWS runs on the Free plan w
 
 **Actual cost screenshot:**
 
-![Actual cost](docs/cost-screenshot.png) *(add the AWS Billing screenshot and the Firebase “Usage and billing” page here)*
+![Actual cost: AWS budget of $5.00 with $0.00 used](docs/cost-screenshot.png)
+
+AWS Budgets on 13 Dec 2026: $5.00 budget, $0.00 used. The Firebase project is on the Spark plan with no billing account, so its cost is $0.
 
 ## Security notes
 - The bucket is private (public access blocked); all access goes through presigned URLs that expire after 15 minutes.

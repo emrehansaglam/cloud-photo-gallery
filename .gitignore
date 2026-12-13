@@ -41,3 +41,4 @@ scripts/task.ps1
 scripts/status.ps1
 scripts/setup-all.ps1
 scripts/push.ps1
+release/
