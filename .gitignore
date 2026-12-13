@@ -29,3 +29,4 @@ gha-creds-*.json
 
 # Local setup log
 kurulum-log.txt
+ci-log.txt

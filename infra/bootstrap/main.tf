@@ -54,10 +54,8 @@ provider "google" {
 data "aws_caller_identity" "current" {}
 
 locals {
-  oidc_subjects = [
-    "repo:${var.github_repo}:ref:refs/heads/main",
-    "repo:${var.github_repo}:pull_request",
-  ]
+  # Only this repository may assume the CI role (any branch, pull requests, manual runs).
+  oidc_subjects = ["repo:${var.github_repo}:*"]
 }
 
 # =========================== AWS ===========================
