@@ -3,7 +3,7 @@
 A small photo gallery: users sign in with **Microsoft Entra ID**, upload photos, and see them in a personal gallery.
 The app is intentionally small. The focus is the **multi-cloud architecture** on **Google Cloud + AWS**, built entirely with **Terraform** and deployed by **GitHub Actions** using **OIDC** (no stored cloud keys).
 
-- **Live app:** `https://<project-id>-gallery.web.app` *(fill in)*
+- **Live app:** https://cloud-photo-gallery-e97cb-gallery.web.app
 - **Demo video:** `<YouTube unlisted / Google Drive link>` *(fill in)*
 - **Author:** Emrehan Sağlam
 
