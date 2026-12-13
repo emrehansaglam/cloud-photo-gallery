@@ -31,3 +31,13 @@ gha-creds-*.json
 kurulum-log.txt
 ci-log.txt
 task-log.txt
+ga-secret.txt
+
+# Local helper scripts (not part of the project)
+KUR.cmd
+CALISTIR.cmd
+DURUM.cmd
+scripts/task.ps1
+scripts/status.ps1
+scripts/setup-all.ps1
+scripts/push.ps1
