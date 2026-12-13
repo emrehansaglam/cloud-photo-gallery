@@ -55,7 +55,13 @@ data "aws_caller_identity" "current" {}
 
 locals {
   # Only this repository may assume the CI role (any branch, pull requests, manual runs).
-  oidc_subjects = ["repo:${var.github_repo}:*"]
+  # GitHub now puts immutable IDs into the subject (repo:owner@123/name@456:...), so both formats are accepted.
+  repo_owner = split("/", var.github_repo)[0]
+  repo_name  = split("/", var.github_repo)[1]
+  oidc_subjects = [
+    "repo:${var.github_repo}:*",
+    "repo:${local.repo_owner}@*/${local.repo_name}@*:*",
+  ]
 }
 
 # =========================== AWS ===========================
