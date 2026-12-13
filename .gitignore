@@ -1,0 +1,31 @@
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+crash.log
+infra/aws/build/
+
+# Generated at deploy time
+frontend/config.js
+
+# Python
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.env
+
+# Generated at deploy time / CI
+firebase.json
+.firebase/
+gha-creds-*.json
+
+# Local setup log
+kurulum-log.txt

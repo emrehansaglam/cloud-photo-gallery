@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cloud Photo Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Generated at deploy time by GitHub Actions (public values only, no secrets) -->
+  <script src="config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@azure/msal-browser@3.30.0/lib/msal-browser.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>📸 Cloud Photo Gallery</h1>
+    <div id="user-area">
+      <span id="user-name"></span>
+      <button id="login-btn">Sign in with Microsoft</button>
+      <button id="logout-btn" class="secondary" hidden>Sign out</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="welcome">
+      <p>Sign in with your Microsoft Entra ID account to upload and view your photos.</p>
+      <p class="muted">Front end on Google Cloud (Firebase Hosting) · API, database, storage and functions on AWS</p>
+    </section>
+
+    <section id="app" hidden>
+      <form id="upload-form" class="card">
+        <h2>Upload a photo</h2>
+        <input type="file" id="file-input" accept="image/jpeg,image/png,image/gif,image/webp" required />
+        <input type="text" id="caption-input" placeholder="Caption (optional)" maxlength="200" />
+        <button type="submit" id="upload-btn">Upload</button>
+        <p id="status" class="muted"></p>
+      </form>
+
+      <h2>My photos <button id="refresh-btn" class="secondary small">Refresh</button></h2>
+      <div id="gallery" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="muted">CSE 415 Term Project · Multi-cloud (Google Cloud + AWS)</footer>
+  <script src="app.js"></script>
+</body>
+</html>
